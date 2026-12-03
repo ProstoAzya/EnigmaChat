@@ -15,6 +15,7 @@ The mod takes your message and encrypts it using the Vigenère cipher (seeded by
 ## Requirements
 - Fabric Loader
 - [Fabric API](https://modrinth.com/mod/fabric-api)
+- [Fabric Language Kotlin](https://modrinth.com/mod/fabric-language-kotlin)
 - [Cloth Config API](https://modrinth.com/mod/cloth-config)
 - [Mod Menu](https://modrinth.com/mod/modmenu) *(optional, for editing settings in-game)*
 
