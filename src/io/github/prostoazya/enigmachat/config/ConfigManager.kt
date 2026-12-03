@@ -31,6 +31,15 @@ object ConfigManager {
         loadConfig(holder.config)
     }
 
+    fun toggleEnabled(): Boolean {
+        val holder = AutoConfig.getConfigHolder(ModConfig::class.java)
+        val config = holder.config
+        config.enabled = !config.enabled
+        ChatHandler.enabled = config.enabled
+        holder.save()
+        return config.enabled
+    }
+
     private fun loadConfig(config: ModConfig) {
         ChatHandler.enabled = config.enabled
         ChatHandler.encryptionKey = config.encryptionKey

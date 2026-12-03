@@ -6,7 +6,7 @@ import me.shedaniel.autoconfig.annotation.ConfigEntry
 
 @Config(name = "enigmachat")
 class ModConfig: ConfigData {
-    val enabled: Boolean = true
+    var enabled: Boolean = true
 
     val encryptionKey: String = "lemon"
     val shuffleKey: String = "watermelon"

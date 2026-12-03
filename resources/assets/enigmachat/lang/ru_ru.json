@@ -22,6 +22,13 @@
   "text.autoconfig.enigmachat.option.builtInCommandsSettings.replaceableCommands.@Tooltip[2]": "Пример: msg",
   "text.autoconfig.enigmachat.option.builtInCommandsSettings.replaceableCommands.@Tooltip[3]": "Пример: w whisper msg",
 
+  "key.category.enigmachat.general": "EnigmaChat",
+  "key.enigmachat.toggle_encrypt": "Включить/выключить шифрование",
+
+  "message.enigmachat.toggle": "Шифрование: %s",
+  "message.enigmachat.enabled": "ВКЛ",
+  "message.enigmachat.disabled": "ВЫКЛ",
+
   "text.enigmachat.error.default": "Ошибка! ",
   "text.enigmachat.error.empty_message": "Ошибка! Сообщение пустое.",
   "text.enigmachat.error.empty_key": "Ошибка! Ключ шифрования пустой. Измените его в конфиге мода.",

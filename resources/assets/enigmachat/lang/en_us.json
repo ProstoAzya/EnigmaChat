@@ -22,6 +22,13 @@
   "text.autoconfig.enigmachat.option.builtInCommandsSettings.replaceableCommands.@Tooltip[2]": "Example: msg",
   "text.autoconfig.enigmachat.option.builtInCommandsSettings.replaceableCommands.@Tooltip[3]": "Example: w whisper msg",
 
+  "key.category.enigmachat.general": "EnigmaChat",
+  "key.enigmachat.toggle_encrypt": "Toggle encryption",
+
+  "message.enigmachat.toggle": "Encryption: %s",
+  "message.enigmachat.enabled": "ON",
+  "message.enigmachat.disabled": "OFF",
+
   "text.enigmachat.error.default": "Error! ",
   "text.enigmachat.error.empty_message": "Error! Message is empty.",
   "text.enigmachat.error.empty_key": "Error! Encryption key is empty. Change it in mod's config.",

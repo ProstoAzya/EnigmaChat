@@ -9,5 +9,6 @@ class EnigmaChatMod: ClientModInitializer {
 
         ChatHandler.register()
         EWCommand.register()
+        KeyBindings.register()
     }
 }
