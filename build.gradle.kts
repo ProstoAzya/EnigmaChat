@@ -29,6 +29,7 @@ fabricModJson {
     name = "Enigma chat"
     description = ""
     author("ProstoAzya")
+    license("MIT")
     environment = Environment.CLIENT
 
     depends("fabricloader", ">=${libs.versions.loader.get()}")
