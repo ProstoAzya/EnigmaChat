@@ -38,6 +38,11 @@ The mod takes your message and encrypts it using the Vigenère cipher (seeded by
 
 </details>
 
+## Planned Features
+Currently, the mod only encrypts private messages (`/ew`, `/msg`, `/w`, etc.). Here is what's planned for future updates:
+- **Public chat encryption:** A dedicated command (like `/ec`) and an auto-encrypt toggle for regular/local chat messages.
+- **Ports to other versions and modloaders**
+
 ## Building
 ```bash
 git clone https://github.com/ProstoAzya/enigmachat.git
